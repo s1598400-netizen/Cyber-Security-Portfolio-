@@ -1,7 +1,34 @@
-Hi I'm Genesis Recinos
+# Hi, I'm Genesis Recinos 👋
 
-Aspiring Cybersecurity Analyst | Based in KCMO, open to unpaid internships 
-I build home labs, investigate the attacks I run against them, and write up what I find like a real SOC ticket. 
+**Aspiring Cybersecurity Analyst** | Based in KCMO | Open to SOC & Cybersecurity Internships
 
-What I work with
-Wireshark
+I build home labs, simulate and investigate attacks against them, and document my findings like real SOC tickets.
+
+---
+
+## 🛠️ Tools & Technologies
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
+
+---
+
+## 📂 Featured Projects
+
+### 1. [Port Scanner](./Port%20Scanner)
+* **Overview:** A custom port scanning tool built to identify open ports and active services on target hosts.
+* **Skills Demonstrated:** Network reconnaissance, TCP/IP fundamentals, scripting.
+
+### 2. Home Lab SOC Investigation *(Coming Soon)*
+* **Overview:** Simulated attack traffic analyzed in Wireshark and documented in a structured incident response report.
+* **Skills Demonstrated:** Packet analysis, threat detection, incident reporting.
+
+---
+
+## 📫 Connect With Me
+* **GitHub:** [@s1598400-netizen](https://github.com/s1598400-netizen)
+* **LinkedIn:** linkedin.com/in/genesisrecinos07
+
+ 
+
