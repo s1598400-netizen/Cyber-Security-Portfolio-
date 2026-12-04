@@ -28,7 +28,7 @@ I build home labs, simulate and investigate attacks against them, and document m
 
 ## 📫 Connect With Me
 * **GitHub:** [@s1598400-netizen](https://github.com/s1598400-netizen)
-* **LinkedIn:** [linkedin.com/in/genesisrecinos07]
+* **LinkedIn:** [Genesis Recinos](https://www.linkedin.com/in/genesisrecinos07)
 
  
 
