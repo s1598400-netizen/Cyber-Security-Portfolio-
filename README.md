@@ -20,7 +20,7 @@ I build home labs, simulate and investigate attacks against them, and document m
 * **Overview:** A custom port scanning tool built to identify open ports and active services on target hosts.
 * **Skills Demonstrated:** Network reconnaissance, TCP/IP fundamentals, scripting.
 
-### 2. Home Lab SOC Investigation *(Coming Soon)*
+### 2. Documenting OWASP Juice Shop exploits and vulnerabilities  
 * **Overview:** Simulated attack traffic analyzed in Wireshark and documented in a structured incident response report.
 * **Skills Demonstrated:** Packet analysis, threat detection, incident reporting.
 
