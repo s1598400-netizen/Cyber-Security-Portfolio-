@@ -1,0 +1,30 @@
+# Web Application Security Report: OWASP Juice Shop
+
+### Summary
+
+### Approach
+
+The approach for this assessment involved systematically identifying vulnerabilities in the OWASP Juice Shop application. The assessment focused on understanding exploitation techniques, evaluating the severity of each vulnerability, and suggesting remediation strategies to mitigate. Each identified vulnerability was mapped to its corresponding [CWE (Common Weakness Enumeration)](https://cwe.mitre.org/) and evaluated using the [Common Vulnerability Scoring System (CVSS)](https://www.first.org/cvss/) calculator to provide a standardized severity rating.
+
+### Scope
+
+The scope of this security assessment covered the OWASP Juice Shop application, which is an intentionally insecure web application used for educational purposes.The following components were included in the assessment:
+- Application endpoints
+- User authentication mechanisms
+- Data storage practices
+- Input validation processes
+- Access control measures
+
+### Tools
+- [Burp Suite Community Edition](https://portswigger.net/burp)
+- [JWT Editor Burp Extension](https://portswigger.net/bappstore/26aaa5ded2f74beea19e2ed8345a93dd)
+- [Sqlmap](https://sqlmap.org/)
+- [CrackStation](https://crackstation.net/)
+- [Hashcat](https://hashcat.net/)
+- [JWT.io](https://jwt.io/)
+- [FoxyProxy](https://getfoxyproxy.org/)
+- [Firefox](https://www.mozilla.org/)
+- [Docker](https://www.docker.com/)
+- [Kali Linux](https://www.kali.org/)
+- [Ubuntu](https://ubuntu.com/)
+- [Windows Subsystem for Linux](https://learn.microsoft.com/windows/wsl/)
