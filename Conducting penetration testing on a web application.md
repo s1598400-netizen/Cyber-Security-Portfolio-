@@ -1,5 +1,7 @@
 # Web Application Security Report: OWASP Juice Shop
 
+[View Pen Testing Report](./Pen%20testing%20Report.md)
+
 **Report by**: Genesis Recinos
 
 ## Summary
