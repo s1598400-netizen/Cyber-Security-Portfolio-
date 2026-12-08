@@ -1,6 +1,11 @@
 # Web Application Security Report: OWASP Juice Shop
 
-### Summary
+**Report by**: Genesis Recinos
+
+## Summary
+
+OWASP Juice Shop is an intentionally insecure web application written in Node.js, Express, and Angular. It includes vulnerabilities from the OWASP Top Ten and other security flaws found in real-world applications. This project serves as a learning guide for understanding and mitigating web application security issues.
+For more information on OWASP Juice Shop, visit the [official OWASP Juice Shop page](https://owasp.org/www-project-juice-shop/).
 
 ### Approach
 
