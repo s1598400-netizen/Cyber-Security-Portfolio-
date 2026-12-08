@@ -28,3 +28,31 @@ The scope of this security assessment covered the OWASP Juice Shop application, 
 - [Kali Linux](https://www.kali.org/)
 - [Ubuntu](https://ubuntu.com/)
 - [Windows Subsystem for Linux](https://learn.microsoft.com/windows/wsl/)
+
+## Summary of Findings
+
+| Finding # | Severity Level | Finding Name                                          | Severity Score |
+|-----------|----------------|-------------------------------------------------------|----------------|
+| 1         | High           | Directory Listing Exposure in '/ftp'                  | 7.5            |
+| 2         | Medium         | Sensitive Data Exposure in Main.js                    | 5.3            |
+| 3         | Critical       | SQL Injection Brute Force in User Login               | 10             |
+| 4         | Critical       | SQL Injection in Product Search                       | 9.8            |
+| 5         | Critical       | Weak Password Hashing (MD5)                           | 9.1            |
+| 6         | High           | Cross-Site Request Forgery (CSRF) in Change Password  | 8.0            |
+| 7         | Medium         | DOM XSS in Product Search                             | 5.4            |
+| 8         | High           | Broken Access Control in Basket Functionality         | 8.1            |
+| 9         | Medium         | Improper Input Validation in Basket Functionality     | 6.5            |
+| 10        | High           | Improper Input Validation in File Upload Functionality| 9.8            |
+| 11        | High           | Insecure Design and Implementation of JWT             | 7.1            |
+
+## Remediation Summary
+
+As a result of this assessment, there are several opportunities to strengthen the security of the OWASP Juice Shop application. Remediation efforts are prioritized below, starting with those that will likely take the least amount of time and effort to complete. It is essential to ensure that all remediation steps and mitigating controls are carefully planned and tested to prevent any service disruptions or loss of data.
+
+**General Recommendations**
+- Implement Proper Access Control: Ensure that all directories and files are properly secured and access is restricted to authorized users only.
+- Use Secure Password Hashing Algorithms: Replace MD5 with a more secure hashing algorithm and implement salting and peppering techniques.
+- Enforce Strong Input Validation: Validate and sanitize all user inputs to prevent SQL injection and XSS attacks.
+- Implement Anti-CSRF Tokens: Ensure that all state-changing requests require a unique token that is verified on the server-side.
+- Use Strong JWT Algorithms: Use stronger algorithms such as HS512 for token signing and ensure tokens have a short expiration time.
+
