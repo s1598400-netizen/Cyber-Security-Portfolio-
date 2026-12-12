@@ -33,7 +33,7 @@ Severity: 10 (Critical) - Potential to gain administrative access to the applica
 
 Remediation: Find the lines containing the vulnerability and fix. 
 
-Vulnerability Located
+Vulnerability Located: Line 15
 
 <img width="1302" height="420" alt="image" src="https://github.com/user-attachments/assets/5f173ca8-234a-46a6-8dd4-0acaf159432d" />
 
