@@ -1,5 +1,6 @@
 ### Setting up a SOC Home Lab Environment 
 <br>
+
 ## Chapter 1: Choosing Your Virtualization Environment
 The first step is deciding where you want to host your virtual machines (VMs). Virtual machines let you run multiple operating systems on a single computer.
 
