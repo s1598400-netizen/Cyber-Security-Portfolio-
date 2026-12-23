@@ -2,7 +2,7 @@
 
 ### Chapter 1: Choosing Your Virtualization Environment
 1. Decide where you want to host your virtual machines (VMs). Virtual machines let you run multiple operating systems on a single computer.
-   There are many virtualization platforms available, such as VMware Workstation, Hyper-V, and VirtualBox.
+ - There are many virtualization platforms available, such as VMware Workstation, Hyper-V, and VirtualBox.
 
 ### For this tutorial, we’ll be using VirtualBox because it’s free, widely used, and beginner-friendly.
 <img width="1888" height="853" alt="image" src="https://github.com/user-attachments/assets/28935135-6a96-4731-aef1-6cdcbd268e19" />
