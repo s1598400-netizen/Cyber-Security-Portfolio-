@@ -1,9 +1,9 @@
-Setting up a SOC Home Lab Environment 
+### Setting up a SOC Home Lab Environment 
 <br>
-Chapter 1: Choosing Your Virtualisation Environment
+## Chapter 1: Choosing Your Virtualization Environment
 The first step is deciding where you want to host your virtual machines (VMs). Virtual machines let you run multiple operating systems on a single computer.
 
-There are many virtualisation platforms available, such as VMware Workstation, Hyper-V, and VirtualBox.
+There are many virtualization platforms available, such as VMware Workstation, Hyper-V, and VirtualBox.
 
 For this tutorial, we’ll be using VirtualBox because it’s free, widely used, and beginner-friendly.
 <img width="1888" height="853" alt="image" src="https://github.com/user-attachments/assets/28935135-6a96-4731-aef1-6cdcbd268e19" />
@@ -13,14 +13,14 @@ Open the installer from your file explorer.
 Follow the setup wizard and install VirtualBox.
 Launch it—you’ll use this to create and manage your virtual machines.
 <br>
-Chapter 2: Preparing Your Virtual Machines
+## Chapter 2: Preparing Your Virtual Machines
 
 For this SOC lab, we’ll use two core systems:
 
 Windows 10 (for simulating endpoints and practicing detection, and smoother setup)
 Kali Linux (a penetration testing and security tool powerhouse)
 <br>
-2.1 Downloading and Installing Windows 10
+## 2.1 Downloading and Installing Windows 10
 1. Go to the official Windows 10 download page. Download Now
 
 2. Run the installer and select “Create installation media”.
