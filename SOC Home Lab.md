@@ -61,5 +61,13 @@ Under Virtual Machines, select the VirtualBox image. (This option makes setup mu
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/05950e4e-d181-48e3-be24-7433bf94a101" />
 
+# Chapter 4: Install Splunk Enterprise onto your Windows machine
+Step 1: Install Splunk Enterprise; without this, you will not be able to log in through your web browser
+<img width="1835" height="328" alt="image" src="https://github.com/user-attachments/assets/69bdef3d-044d-48af-9ddb-07307bb9e00e" />
+<img width="700" height="682" alt="image" src="https://github.com/user-attachments/assets/e1a0a31b-5b6d-4c32-a2ae-068e4025a31c" />
+<img width="910" height="511" alt="image" src="https://github.com/user-attachments/assets/4f55e79b-349b-4568-a0ef-de220a2fce41" />
+
+Step 2: Create an account or login to Splunk and verify email to proceed with download. 
+
 
 
