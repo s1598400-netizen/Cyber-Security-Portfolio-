@@ -64,10 +64,23 @@ Under Virtual Machines, select the VirtualBox image. (This option makes setup mu
 # Chapter 4: Install Splunk Enterprise onto your Windows machine
 Step 1: Install Splunk Enterprise; without this, you will not be able to log in through your web browser
 <img width="1835" height="328" alt="image" src="https://github.com/user-attachments/assets/69bdef3d-044d-48af-9ddb-07307bb9e00e" />
-<img width="700" height="682" alt="image" src="https://github.com/user-attachments/assets/e1a0a31b-5b6d-4c32-a2ae-068e4025a31c" />
-<img width="910" height="511" alt="image" src="https://github.com/user-attachments/assets/4f55e79b-349b-4568-a0ef-de220a2fce41" />
 
-Step 2: Create an account or login to Splunk and verify email to proceed with download. 
+Step 2: Create an account or login into Splunk and verify email to proceed with download. 
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/e1a0a31b-5b6d-4c32-a2ae-068e4025a31c" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/4f55e79b-349b-4568-a0ef-de220a2fce41" />
+
+<br> 
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/4908332c-f9ea-4128-a728-c8f7588cdad0" />
+
+‼️I chose Virtual Account as there was no other options (do not pick Domain Account, since Windows 10 VM is standalone and isn't joined to an Active Directory domain)
+
+<img width="567" height="492" alt="image" src="https://github.com/user-attachments/assets/9349c901-c155-4048-be14-f11ff223e592" />
+
+Step 3. Create Login (doesn't need to be the same as the one from web)
+
+<img width="567" height="506" alt="image" src="https://github.com/user-attachments/assets/fb99711f-6b45-454d-9ea2-a70946e50abe" />
+
 
 
 
