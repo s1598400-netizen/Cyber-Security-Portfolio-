@@ -75,11 +75,14 @@ Step 2: Create an account or login into Splunk and verify email to proceed with 
 
 ‼️I chose Virtual Account as there was no other options (do not pick Domain Account, since Windows 10 VM is standalone and isn't joined to an Active Directory domain)
 
-<img width="567" height="492" alt="image" src="https://github.com/user-attachments/assets/9349c901-c155-4048-be14-f11ff223e592" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/9349c901-c155-4048-be14-f11ff223e592" />
 
 Step 3. Create Login (doesn't need to be the same as the one from web)
 
-<img width="567" height="506" alt="image" src="https://github.com/user-attachments/assets/fb99711f-6b45-454d-9ea2-a70946e50abe" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/fb99711f-6b45-454d-9ea2-a70946e50abe" />
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/f9329fa9-99b4-45ee-acc1-f485aafb4e7e" />
+
 
 
 
