@@ -11,6 +11,7 @@
    
 - Follow the setup wizard and install VirtualBox. Launch it—you’ll use this to create and manage your virtual machines.
 <br>
+
 ## Chapter 2: Preparing Your Virtual Machines
 
 1. For this SOC lab, we’ll use two core systems:
