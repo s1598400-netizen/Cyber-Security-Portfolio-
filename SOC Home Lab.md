@@ -1,5 +1,6 @@
 # Setting up a SOC Home Lab Environment 
 <br>
+
 ## Chapter 1: Choosing Your Virtualization Environment
 
 1. Decide where you want to host your virtual machines (VMs). Virtual machines let you run multiple operating systems on a single computer.
@@ -18,6 +19,7 @@ Follow the setup wizard and install VirtualBox. Launch it—you’ll use this to
 1. For this SOC lab, we’ll use two core systems:
 
 Windows 10 (for simulating endpoints and practicing detection, and smoother setup)
+
 Kali Linux (a penetration testing and security tool powerhouse)
 <br>
 ## 2.1 Downloading and Installing Windows 10
