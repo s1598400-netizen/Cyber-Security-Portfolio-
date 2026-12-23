@@ -17,8 +17,8 @@ I build home labs, simulate and investigate attacks against them, and document m
 ## 📂 Featured Projects
 
 ### 1. [SOC Home Lab](./SOC%20Home%20Lab)
-* **Overview:** A custom port scanning tool built to identify open ports and active services on target hosts.
-* **Skills Demonstrated:** Network reconnaissance, TCP/IP fundamentals, scripting.
+* **Overview:** Built a virtualized Security Operations Center (SOC) lab to simulate real-world network attacks, collect endpoint and network logs, and triage alerts like an analyst.
+* **Skills Demonstrated:** Log analysis, SIEM monitoring, alert triage, incident documentation, virtualization.
 
 ### 2. [Documenting OWASP Juice Shop exploits and vulnerabilities](./Pen%20testing%20Report.md)
 * **Overview:** Simulated attack traffic analyzed in Wireshark and documented in a structured incident response report.
