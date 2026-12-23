@@ -10,7 +10,6 @@
 2. Once downloaded open the installer from your file explorer.
    
 - Follow the setup wizard and install VirtualBox. Launch it—you’ll use this to create and manage your virtual machines.
-<br>
 
 ## Chapter 2: Preparing Your Virtual Machines
 
