@@ -18,7 +18,7 @@
 -  Windows 10 (for simulating endpoints and practicing detection, and smoother setup)
 
 -  Kali Linux (a penetration testing and security tool powerhouse)
-<br>
+
 ## 2.1 Downloading and Installing Windows 10
 1. Go to the official Windows 10 download page. Download Now.
 
@@ -37,6 +37,8 @@ Memory (RAM): 2 GB (2048 MB)
 Processors: 1 CPU
 
 Virtual Hard Disk: 50 GB.
+<img width="662" height="468" alt="image" src="https://github.com/user-attachments/assets/4c0765e9-10cf-4705-8caa-0253ed0d7644" />
+
 
 Complete the setup and click “Start” to launch your Windows VM.
 ### 💭When asked for a product key, choose “I don’t have a product key.” You’ll still be able to complete the installation
