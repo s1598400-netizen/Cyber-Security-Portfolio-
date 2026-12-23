@@ -5,7 +5,7 @@
  - There are many virtualization platforms available, such as VMware Workstation, Hyper-V, and VirtualBox.
 
 ### For this tutorial, we’ll be using VirtualBox because it’s free, widely used, and beginner-friendly.
-<img width="1888" height="853" alt="image" src="https://github.com/user-attachments/assets/28935135-6a96-4731-aef1-6cdcbd268e19" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/28935135-6a96-4731-aef1-6cdcbd268e19" />
 
 2. Once downloaded open the installer from your file explorer.
    
@@ -19,7 +19,7 @@
 
 -  Kali Linux (a penetration testing and security tool powerhouse)
 
-## 2.1 Downloading and Installing Windows 10
+## Chapter 2.1: Downloading and Installing Windows 10
 1. Go to the official Windows 10 download page. Download Now.
 
 2. Run the installer and select “Create installation media”.
@@ -32,17 +32,16 @@
 
 6. Assign resources based on your computer’s capacity. Recommended minimums:
 
-Memory (RAM): 2 GB (2048 MB)
+ - Memory (RAM): 2 GB (2048 MB)
 
-Processors: 1 CPU
+ - Processors: 1 CPU
 
-Virtual Hard Disk: 50 GB.
-<img width="662" height="468" alt="image" src="https://github.com/user-attachments/assets/4c0765e9-10cf-4705-8caa-0253ed0d7644" />
+ - Virtual Hard Disk: 50 GB.
 
+7. Complete the setup and click “Start” to launch your Windows VM.
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/4c0765e9-10cf-4705-8caa-0253ed0d7644" />
 
-Complete the setup and click “Start” to launch your Windows VM.
 ### 💭When asked for a product key, choose “I don’t have a product key.” You’ll still be able to complete the installation
-<br>
 
 # Chapter 3: Downloading and Installing Kali Linux
 Next, we’ll add Kali Linux to our lab.
@@ -51,12 +50,16 @@ Next, we’ll add Kali Linux to our lab.
 
 Under Virtual Machines, select the VirtualBox image. (This option makes setup much faster.)
 
-<img width="1687" height="865" alt="image" src="https://github.com/user-attachments/assets/3eba1a2e-816c-4441-827e-9b178430cf10" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/3eba1a2e-816c-4441-827e-9b178430cf10" />
+<br> 
 2. Install Kali and extract the compressed folder contents into VirtualBox (7-Zip makes it easy to extract, I recommend it for a quicker install, or install it using the same method as Windows VM)
-<img width="1050" height="117" alt="image" src="https://github.com/user-attachments/assets/d95adbd9-880d-4fd3-9423-b14dee9e0afd" />
-3. Start the Kali VM. And set up a user name and password
-<img width="1043" height="861" alt="image" src="https://github.com/user-attachments/assets/2c56cfbd-8c79-4392-a623-e7d4ec0d54a2" />
 <br>
+<br> 
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/d95adbd9-880d-4fd3-9423-b14dee9e0afd" />
+ 
+3. Start the Kali VM & set up a user account
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/05950e4e-d181-48e3-be24-7433bf94a101" />
 
 
 
