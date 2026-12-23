@@ -16,7 +16,7 @@ I build home labs, simulate and investigate attacks against them, and document m
 
 ## 📂 Featured Projects
 
-### 1. [SOC Home Lab](./SOC Home%20Slab)
+### 1. [SOC Home Lab](./SOC%20Home%20Lab)
 * **Overview:** A custom port scanning tool built to identify open ports and active services on target hosts.
 * **Skills Demonstrated:** Network reconnaissance, TCP/IP fundamentals, scripting.
 
