@@ -1,4 +1,4 @@
-# Setting up a SOC Home Lab Environment 
+# Setting up a SOC Home Lab Environment 🖥️💻
 <br>
 
 ## Chapter 1: Choosing Your Virtualization Environment
@@ -43,3 +43,21 @@ Virtual Hard Disk: 50 GB.
 
 Complete the setup and click “Start” to launch your Windows VM.
 ### 💭When asked for a product key, choose “I don’t have a product key.” You’ll still be able to complete the installation
+<br>
+
+# Chapter 3: Downloading and Installing Kali Linux
+Next, we’ll add Kali Linux to our lab.
+
+1. Go to the Kali Linux download page.
+
+Under Virtual Machines, select the VirtualBox image. (This option makes setup much faster.)
+
+<img width="1687" height="865" alt="image" src="https://github.com/user-attachments/assets/3eba1a2e-816c-4441-827e-9b178430cf10" />
+2. Install Kali and extract the compressed folder contents into VirtualBox (7-Zip makes it easy to extract, I recommend it for a quicker install, or install it using the same method as Windows VM)
+<img width="1050" height="117" alt="image" src="https://github.com/user-attachments/assets/d95adbd9-880d-4fd3-9423-b14dee9e0afd" />
+3. Start the Kali VM. And set up a user name and password
+<img width="1043" height="861" alt="image" src="https://github.com/user-attachments/assets/2c56cfbd-8c79-4392-a623-e7d4ec0d54a2" />
+<br>
+
+
+
