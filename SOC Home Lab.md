@@ -15,9 +15,9 @@
 
 1. For this SOC lab, we’ll use two core systems:
 
-Windows 10 (for simulating endpoints and practicing detection, and smoother setup)
+-  Windows 10 (for simulating endpoints and practicing detection, and smoother setup)
 
-Kali Linux (a penetration testing and security tool powerhouse)
+-  Kali Linux (a penetration testing and security tool powerhouse)
 <br>
 ## 2.1 Downloading and Installing Windows 10
 1. Go to the official Windows 10 download page. Download Now.
