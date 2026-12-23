@@ -1,5 +1,4 @@
 # Setting up a SOC Home Lab Environment 🖥️💻
-<br>
 
 ## Chapter 1: Choosing Your Virtualization Environment
 
