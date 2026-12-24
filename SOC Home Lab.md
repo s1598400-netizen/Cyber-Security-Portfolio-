@@ -83,11 +83,28 @@ Step 3. Create Login (doesn't need to be the same as the one from web)
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/f9329fa9-99b4-45ee-acc1-f485aafb4e7e" />
 
-# Login and Access 
+Login and Access 
 
 <img width="320" alt="image" src="https://github.com/user-attachments/assets/7ff021b2-3464-4bd6-a09c-e0e51bdab08d" /> | <img width="320" alt="image" src="https://github.com/user-attachments/assets/4424e2b6-113c-4dc7-b7b5-e70cb2736fe3" /> 
 
+# Chapter 5: Sysmon Installation & Configuration
+Why Sysmon?
 
+Windows Event Logs are good, but Sysmon is great. It provides incredibly detailed information about process creations, network connections, file changes, and more. Using a robust configuration file (like Olaf Hartong's) applies a set of rules to filter out noise and log only the most security-relevant events.
 
+Step 1: Use this link to download Sysmon https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
+<img width="317" height="107" alt="image" src="https://github.com/user-attachments/assets/b7e8e28a-18f7-4c51-a0e0-8e3ff996a767" />
 
+Step 2: Extract the Sysmon download file
 
+Step 3: To configure Sysmon, we will use the Olaf configuration. Open the RAW file, right-click and save the file as “sysmonconfig”, and save it to the extracted Sysmon file
+
+Concept note: Without a good configuration, Sysmon can overwhelm you with irrelevant logs. Using a community-tested config ensures you capture useful security events.
+
+https://github.com/olafhartong/sysmon-modular/blob/a9ff298f6d228c181be71b213c73d111c6096f41/sysmonconfig.xml
+
+Step 4: Copy the path address of the Sysmon file in your downloads. Next, open “Windows PowerShell” and run it as an administrator
+<img width="717" height="347" alt="image" src="https://github.com/user-attachments/assets/d0d37b66-ac85-43de-ad96-3f75a1f7faeb" />
+
+Step 5: Type in “cd + path address”, there after type in “.\Sysmon64.exe -i .\sysmonconfig.xml” to install Sysmon 
+<img width="487" height="45" alt="image" src="https://github.com/user-attachments/assets/12e9e951-6830-41df-97df-31ea6d1bf737" />
